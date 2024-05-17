@@ -1,10 +1,12 @@
 # 塑形 Modeling
 ## 地形 Terrain
-[預設地形]()大致正確，但精度不高、仍須修正。
-### 數值地形模型(DTM)
-取得高解析度的地形資料並透過模組或外掛來[生成](https://github.com/BuildTheEarth/terraplusplus/wiki/Custom-terrain-dataset-guide)，是最輕鬆、最準確的方式。
+T++/T+-可以利用數值地形模型(DTM)來生成[定製地形](https://github.com/BuildTheEarth/terraplusplus/wiki/Custom-terrain-dataset-guide)，但地形準確與否取決於資料集的解析度。
+除非解析度為1公尺網格間距，否則多少都需要手動修正，而臺灣目前使用的資料集解析度為20公尺網格間距。
+### 高程點
+| 資料類型 | 方法 | 備註 |
+| --- | :---: | :---: | --- | --- |
+| 網路地圖圖磚服務(WMTS) |  |
+| Google Earth |  |
 ### 等高線
-
-### 網格法
-### 放射法
+### 
 ## 建築物 Building
