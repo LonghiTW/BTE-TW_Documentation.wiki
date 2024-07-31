@@ -6,7 +6,7 @@
 ## 地圖系統
 要達到還原地球的目標，首要問題是如何將「地球」攤平到 Minecraft 世界中，這就如同繪製一張地圖一般，需要透過投影法，展開弧形的地球表面。BTE 採用的是特殊布局的類 Dymaxion 正形投影，幾乎沒有形狀上的變形，面積上的變形也極小。以此建立起座標系統的對應後，便能將地形、道路等資料匯入到遊戲中。
 ![BTE Projection](https://github.com/user-attachments/assets/2921e2a1-22a2-4634-bb0e-8cb4f02586b8)
-延伸閱讀：[地圖投影]()、[地圖變形]()
+延伸閱讀：[投影與變形](https://github.com/LonghiTW/BTE-TW_Documentation/wiki/%E6%8A%95%E5%BD%B1%E8%88%87%E8%AE%8A%E5%BD%A2)
 ## 建築高度
 Minecraft 的建築範圍是有限的，高度方向的座標範圍限制：在 1.18 以前是 0 ~ 255；後來變更為 -64 ~ 319。兩者對於還原地球這個目標來說都完全是不夠的，因此需要透過一些手段來解決這個問題。
 ### CubicChunks (CC)
