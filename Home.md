@@ -1,7 +1,5 @@
 # 簡介
 **Build The Earth (BTE)** 是一個世界最大的 Minecraft 專案計劃[*](https://www.guinnessworldrecords.com/world-records/734997-biggest-minecraft-project)，目標是以 1：1 的比例在 Minecraft 中重現整個地球。而「BTE 臺灣」就是負責還原臺灣的團隊。
-
-延伸閱讀：[老王賣瓜]()
 ## 地圖系統
 要達到還原地球的目標，首要問題是如何將「地球」攤平到 Minecraft 世界中，這就如同繪製一張地圖一般，需要透過投影法，展開弧形的地球表面。BTE 採用的是特殊布局的類 Dymaxion 正形投影，幾乎沒有形狀上的變形，面積上的變形也極小。以此建立起座標系統的對應後，便能將地形、道路等資料匯入到遊戲中。
 ![BTE Projection](https://github.com/user-attachments/assets/2921e2a1-22a2-4634-bb0e-8cb4f02586b8)
