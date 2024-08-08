@@ -5,7 +5,7 @@
 ![BTE Projection](https://github.com/user-attachments/assets/2921e2a1-22a2-4634-bb0e-8cb4f02586b8)
 延伸閱讀：[投影與變形](https://github.com/LonghiTW/BTE-TW_Documentation/wiki/%E6%8A%95%E5%BD%B1%E8%88%87%E8%AE%8A%E5%BD%A2)
 ### 地形資料
-預設的地形資料在臺灣錯誤百出，因此有另外導入政府資料開放平台的[數值地形模型（DTM）資料](https://data.gov.tw/datasets/search?p=1&size=10&s=_score_desc&rtt=2567)，除了沒有資料的馬祖外，其餘地區的地形都正確許多。然而開放資料的網格間距為20公尺，建築時仍舊需要人工修正。
+預設的地形資料在臺灣錯誤百出，因此有另外導入政府資料開放平台的[數值地形模型（DTM）資料](https://data.gov.tw/datasets/search?p=1&size=10&s=_score_desc&rtt=2567)。除了沒有資料的馬祖外，其餘地區的地形都正確許多。然而開放資料的網格間距也高達20公尺，要追求精確仍舊仰賴人工修正。
 ## 建築高度
 Minecraft 的建築範圍是有限的，高度方向的座標範圍限制：在 1.18 以前是 0 ~ 255；後來變更為 -64 ~ 319。兩者對於還原地球這個目標來說都完全是不夠的，因此需要透過一些手段來解決這個問題。
 ### CubicChunks (CC)
