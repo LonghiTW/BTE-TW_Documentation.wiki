@@ -7,12 +7,12 @@
 ### 地圖資料
 | 資料類型 | 資料來源 | 備註 |
 | :---: | --- | --- |
-| 高程 | [20公尺網格數值地形模型（DTM）資料](https://data.gov.tw/datasets/search?p=1&size=10&s=_score_desc&rtt=2567) | BTE 臺灣目前使用的資料更新至2022。除了沒有資料的馬祖外，其餘地區的地形相較於預設資料都正確許多。然而20公尺網格的精度依然非常差，需仰賴人工修正。若有解析度更高的 DTM 可生成[定製地形](https://github.com/BuildTheEarth/terraplusplus/wiki/Custom-terrain-dataset-guide)。 |
+| 高程 | [20公尺網格數值地形模型資料](https://data.gov.tw/datasets/search?p=1&size=10&s=_score_desc&rtt=2567) | BTE 臺灣目前使用的資料更新至2022。除了沒有資料的馬祖外，其餘地區的地形相較於預設資料都正確許多。然而20公尺網格的精度依然非常差，需仰賴人工修正。若有解析度更高的 DTM 可生成[定製地形](https://github.com/BuildTheEarth/terraplusplus/wiki/Custom-terrain-dataset-guide)。 |
 | 建築、道路、水流 | [OpenStreetMap](https://www.openstreetmap.org/) (OSM) | 不建議透過修改 OSM 資料的方法來重新生成這些輪廓，因為資料似乎無法即時的反應到遊戲中。若有相關需求可以使用 [TerraSketch](https://app.terrasketch.codestian.com/)。 |
 | 樹木 | [treecover2000 v1.7](https://earthenginepartners.appspot.com/science-2013-global-forest/download_v1.7.html) | BTE 臺灣的伺服器未啟用樹木生成。若有相關需求可以使用 TreePack 2.0。 |
 | 生態域 | [柯本氣候分類法](https://zh.wikipedia.org/wiki/柯本气候分类法) | BTE 臺灣的伺服器未啟用生態域生成。雖可[定製生態域](https://github.com/BuildTheEarth/terraplusplus/wiki/Biome-Overriding)，但若有相關需求建議直接使用 WE 的功能來更改生態域。 |
 
-延伸閱讀：[數值地形模型]()
+延伸閱讀：[高程資料](https://github.com/LonghiTW/BTE-TW_Documentation/wiki/圖資#高程資料)
 ## 建築高度
 Minecraft 的建築範圍是有限的，高度方向的座標範圍限制：在 1.18 以前是 0 ~ 255；後來變更為 -64 ~ 319。然而兩者對於還原地球這個目標而言，完全都是不夠的，因此需要透過一些手段來解決這個問題。
 ### CubicChunks (CC)
